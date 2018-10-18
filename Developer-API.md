@@ -60,7 +60,7 @@ public final class OkHttpWeaver extends BaseWeaver {
 ```
 
 
-```java
+```groovy
     
 buildscript {
     repositories {
