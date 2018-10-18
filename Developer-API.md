@@ -60,4 +60,18 @@ public final class OkHttpWeaver extends BaseWeaver {
 ```
 
 
+```java
+    
+buildscript {
+    repositories {
+        jcenter()
+        google()
+    }
+    dependencies {
+        classpath 'com.quinn.hunter:hunter-transform:0.8.5'
+    }
+}
+
+```
+
 
