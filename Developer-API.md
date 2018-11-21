@@ -68,7 +68,7 @@ buildscript {
         google()
     }
     dependencies {
-        classpath 'com.quinn.hunter:hunter-transform:0.8.5'
+        classpath 'com.quinn.hunter:hunter-transform:0.8.6'
     }
 }
 
