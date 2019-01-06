@@ -38,6 +38,10 @@ final class OkHttpHunterTransform extends HunterTransform {
         return okHttpHunterExtension.runVariant; //RunVariant, default value is ALWAYS
     }
 
+    @Override
+    protected boolean inDuplcatedClassSafeMode() {
+        return okHttpHunterExtension.duplcatedClassSafeMode;
+    }
 }
 
 
@@ -68,7 +72,7 @@ buildscript {
         google()
     }
     dependencies {
-        classpath 'com.quinn.hunter:hunter-transform:0.8.6'
+        classpath 'com.quinn.hunter:hunter-transform:0.9.0'
     }
 }
 
