@@ -1,4 +1,6 @@
-It costs alomst nothing to upgrade your okhttp to 3.11. I recommend you to upgrade your okhttp.
+It costs alomst nothing to upgrade your okhttp to 3.11. I recommend you to upgrade your okhttp. from 3.11 and above, you can use EventListener.
+
+
 But if you want to use OkHttp-Plugin for okhttp below 3.11, Hunter also can help you.
 
 
