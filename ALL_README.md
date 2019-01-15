@@ -1,1 +1,0 @@
-List of README docs in English and Chinese, it's welcome to translate them into other languages.
