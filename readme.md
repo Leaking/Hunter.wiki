@@ -1,1 +1,0 @@
-list of readme in English and Chinese
