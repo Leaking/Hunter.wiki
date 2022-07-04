@@ -17,11 +17,11 @@ repositories {
 
 buildscript {
     repositories {
-        jcenter()
+        mavenCentral()
         google()
     }
     dependencies {
-        classpath 'com.quinn.hunter:hunter-okhttp-plugin:0.9.1'
+        classpath 'cn.quinn.hunter:hunter-okhttp-plugin:1.2.1'
     }
 }
 
